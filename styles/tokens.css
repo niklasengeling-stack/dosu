@@ -1,0 +1,89 @@
+/* =========================================================
+   DOSU – Design Tokens
+   Basis fuer den lokalen HTML/CSS-Aufbau, spaeter 1:1 nach
+   Webflow uebertragbar (Variablen -> Webflow Variables).
+   ========================================================= */
+
+@font-face {
+  font-family: "Inter 18pt";
+  src: url("../assets/fonts/Inter_18pt-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter 18pt";
+  src: url("../assets/fonts/Inter_18pt-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter 18pt";
+  src: url("../assets/fonts/Inter_18pt-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter 18pt";
+  src: url("../assets/fonts/Inter_18pt-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter 24pt";
+  src: url("../assets/fonts/Inter_24pt-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- Farben: Primär / Marke ---- */
+  --color-indigo-900: #0A0D45;   /* Logo-Grundfarbe, dunkle Flächen, Headlines auf hell */
+  --color-indigo-800: #100B7A;   /* Pantone 2738 C (approx.) – dunkelster Gradient-Punkt */
+  --color-periwinkle-500: #4A55C4; /* Pantone 2726 C (approx.) – Sekundärfarbe, Card-Grund */
+  --color-lavender-200: #A5B3FF;   /* Tints / Subtext auf dunklem Grund */
+
+  /* ---- Farbe: Akzent ---- */
+  --color-mint-400: #3CDBC0;     /* Pantone 333 C (approx.) – Signature-Akzent, Buttons, KPIs */
+
+  /* ---- Neutral ---- */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+  /* ---- Gradient ---- */
+  --gradient-hero: linear-gradient(180deg, var(--color-indigo-800) 0%, var(--color-periwinkle-500) 100%);
+
+  /* ---- Typografie ---- */
+  --font-body: "Inter 18pt", system-ui, sans-serif;
+  --font-display: "Inter 24pt", system-ui, sans-serif;
+
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  /* ---- Radius ---- */
+  --radius-pill: 999px;
+  --radius-card: 24px;
+
+  /* ---- Spacing-Skala (8px-Basis, an Screens orientiert) ---- */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+  --space-7: 96px;
+}
+
+/* Utility-Klassen: Logo-Varianten je nach Hintergrund einsetzen */
+.on-dark  { color: var(--color-white); }
+.on-light { color: var(--color-indigo-900); }

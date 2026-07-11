@@ -1,0 +1,79 @@
+{
+  "brand": "DOSU",
+  "tagline": "Weitblick entscheidet.",
+  "color": {
+    "primary": {
+      "indigo-900": { "hex": "#0A0D45", "pantone": null, "usage": "Logo-Grundfarbe, Headlines auf hellem Grund, dunkle Flächen/Karten" },
+      "indigo-800": { "hex": "#100B7A", "pantone": "2738 C", "usage": "Primäre Markenfarbe, dunkelster Punkt der Hero-Gradients (approximiert, exakten Wert per Pantone Bridge / Bildvorlage verifizieren)" },
+      "periwinkle-500": { "hex": "#4A55C4", "pantone": "2726 C", "usage": "Sekundärfarbe, mittlerer/heller Punkt der Gradients, Card-Hintergründe (approximiert, verifizieren)" },
+      "lavender-200": { "hex": "#A5B3FF", "pantone": null, "usage": "Tints, Subtext/Fließtext auf dunklem Grund, helle Akzentflächen" }
+    },
+    "accent": {
+      "mint-400": { "hex": "#3CDBC0", "pantone": "333 C", "usage": "Signature-Akzent (Logo-Punkt), Buttons, KPI-Highlights, aktive States (approximiert, verifizieren)" }
+    },
+    "neutral": {
+      "white": { "hex": "#FFFFFF", "usage": "Text auf dunklem Grund, helle Flächen/Cards" }
+    },
+    "gradient": {
+      "hero-dark": {
+        "direction": "to bottom / diagonal",
+        "stops": ["indigo-800 #100B7A", "periwinkle-500 #4A55C4"],
+        "usage": "Cover-/Hero-Flächen, Slides, dunkle Sections"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "body": "Inter 18pt",
+      "display": "Inter 24pt"
+    },
+    "note": "Inter wird in zwei optischen Größen (opsz-Instanzen) eingesetzt: '18pt' fuer Fliesstext/UI in kleineren Groessen, '24pt' fuer groessere Headlines/Display-Typo. Verfuegbare Schnitte: Light, Regular, Medium, Bold (24pt bisher nur als Bold vorhanden).",
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    },
+    "files": {
+      "Inter 18pt Light": "assets/fonts/Inter_18pt-Light.ttf",
+      "Inter 18pt Regular": "assets/fonts/Inter_18pt-Regular.ttf",
+      "Inter 18pt Medium": "assets/fonts/Inter_18pt-Medium.ttf",
+      "Inter 18pt Bold": "assets/fonts/Inter_18pt-Bold.ttf",
+      "Inter 24pt Bold": "assets/fonts/Inter_24pt-Bold.ttf"
+    }
+  },
+  "logo": {
+    "dark": {
+      "file": "assets/logo/dosu-logo-dark.svg",
+      "wordmarkColor": "#0A0D45",
+      "dotColor": "#3CDBC0",
+      "usage": "Auf hellen/weissen Hintergruenden"
+    },
+    "white": {
+      "file": "assets/logo/dosu-logo-white.svg",
+      "wordmarkColor": "#FFFFFF",
+      "dotColor": "#3CDBC0",
+      "usage": "Auf dunklen/farbigen Hintergruenden (Gradient, Indigo, Fotos)"
+    }
+  },
+  "radius": {
+    "pill": "999px",
+    "card": "24px",
+    "note": "Durchgaengig stark abgerundete Ecken: Pill-Buttons/Tags, Karten mit grossem Radius"
+  },
+  "components": {
+    "buttonPill": {
+      "variants": ["filled-mint-on-dark", "filled-white-on-dark", "outline-mint-on-dark"]
+    },
+    "tagPill": {
+      "variants": ["active-filled-mint", "inactive-outline-mint"]
+    },
+    "splitCard": {
+      "description": "Zweigeteilte Karte: Textblock (dunkel oder farbig) + Bildblock, gemeinsame abgerundete Aussenkontur",
+      "themes": ["dark-on-gradient", "light-on-white"]
+    },
+    "statDisplay": {
+      "description": "Ueberdimensionierte, angeschnittene Kennzahl in Mint auf dunklem Grund (z.B. Investoren-/Performance-Folien)"
+    }
+  }
+}
