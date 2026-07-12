@@ -8,6 +8,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 96px; /* Platz fuer den Sticky-Header bei Anker-Sprüngen */
+  overflow-x: hidden;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -22,6 +23,7 @@ body {
   background: var(--color-indigo-900);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 img { max-width: 100%; display: block; }
@@ -381,6 +383,7 @@ p { margin: 0 0 var(--space-2); }
   grid-template-columns: repeat(3, minmax(0,1fr));
   gap: var(--space-3);
 }
+.pillar-grid.pillar-grid-4col { grid-template-columns: repeat(4, minmax(0,1fr)); }
 .pillar-card {
   background: var(--color-card-dark);
   border-radius: var(--radius-card);
@@ -1229,6 +1232,7 @@ p { margin: 0 0 var(--space-2); }
 
 /* ---------- Download-/Link-Listen ---------- */
 .link-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.link-list.link-list-2col { grid-template-columns: repeat(2, 1fr); }
 .link-list a {
   display: block;
   padding: 12px 18px;
@@ -1276,7 +1280,7 @@ p { margin: 0 0 var(--space-2); }
 }
 .footer-grid ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .footer-grid a:hover { color: var(--color-white); }
-.footer-logo img { height: 72px; margin-bottom: var(--space-2); display: block; }
+.footer-logo img { height: 40px; margin-bottom: var(--space-2); display: block; }
 .footer-logo, .footer-logo p { padding: 0; margin-left: 0; }
 .footer-bottom {
   display: flex;
@@ -1312,6 +1316,7 @@ p { margin: 0 0 var(--space-2); }
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .pillar-grid { grid-template-columns: 1fr; }
+  .pillar-grid.pillar-grid-4col { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .hero-stats { grid-template-columns: repeat(2, 1fr); }
   .stat-grid { grid-template-columns: repeat(2, 1fr); }
   .badge-grid, .badge-grid-4, .badge-grid-5 { grid-template-columns: repeat(2, 1fr); }
@@ -1332,6 +1337,8 @@ p { margin: 0 0 var(--space-2); }
   .badge-grid, .badge-grid-4, .badge-grid-5 { grid-template-columns: 1fr; }
   .benefit-grid { grid-template-columns: 1fr; }
   .job-list li { flex-direction: column; align-items: flex-start; }
+  .pillar-grid.pillar-grid-4col { grid-template-columns: 1fr; }
+  .link-list.link-list-2col { grid-template-columns: 1fr; }
 }
 
 /* Nav wechselt frühzeitig aufs Burgermenü, da die erweiterte Nav sonst umbricht */
