@@ -357,20 +357,23 @@ p { margin: 0 0 var(--space-2); }
 
 @media (max-width: 720px) {
   .hero-seals-group {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    justify-items: center;
+    align-items: stretch;
     gap: var(--space-3);
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scroll-snap-type: x proximity;
-    padding: 4px 4px 8px;
-    margin: 0 calc(-1 * var(--space-3));
+    width: 100%;
   }
   .hero-seal-box {
-    scroll-snap-align: start;
-    padding: 14px 18px;
+    width: 100%;
+    padding: 14px 10px;
   }
-  .hero-seal-box img { height: 68px; }
+  .hero-seal-box img { height: 56px; }
+  /* Ungerade letzte Kachel zentriert über beide Spalten */
+  .hero-seal-box:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: calc(50% - (var(--space-3) / 2));
+  }
 }
 
 /* ---------- Pillars ---------- */
@@ -735,11 +738,14 @@ p { margin: 0 0 var(--space-2); }
 .form-basic label { display: block; font-size: 0.85rem; font-weight: var(--fw-medium); color: var(--color-lavender-200); margin-bottom: 6px; }
 .form-basic input, .form-basic select, .form-basic textarea {
   width: 100%;
+  max-width: 100%;
   padding: 13px 16px;
   border-radius: 12px;
   border: 1.5px solid rgba(10,13,69,.15);
   font-family: var(--font-body);
-  font-size: 0.95rem;
+  /* min. 16px, sonst zoomt iOS Safari beim Fokussieren automatisch rein
+     und die Seite wirkt danach "verschoben"/überlaufend */
+  font-size: 16px;
   background: var(--color-white);
   color: var(--color-indigo-900);
   transition: border-color .2s ease, box-shadow .2s ease;
@@ -777,6 +783,7 @@ p { margin: 0 0 var(--space-2); }
 
 .custom-select-trigger {
   width: 100%;
+  max-width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -787,7 +794,7 @@ p { margin: 0 0 var(--space-2); }
   background: var(--color-white);
   color: var(--color-indigo-900);
   font-family: var(--font-body);
-  font-size: 0.95rem;
+  font-size: 16px;
   font-weight: var(--fw-regular);
   cursor: pointer;
   text-align: left;
