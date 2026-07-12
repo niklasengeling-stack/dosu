@@ -1,0 +1,38 @@
+/* =========================================================
+   DOSU – Page-Transition Overlay
+   Verlaufs-Hintergrund faehrt vollflaechig von oben herein
+   (Cover) und verschwindet anschliessend vollflaechig nach
+   unten (Reveal). Mittig: der Logo-Loader (Lottie).
+   ========================================================= */
+
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-hero);
+  transform: translateY(0);
+  transition: transform .65s cubic-bezier(.76, 0, .24, 1);
+  will-change: transform;
+}
+
+.page-transition.no-anim {
+  transition: none;
+}
+
+.page-transition.is-hidden {
+  transform: translateY(100%);
+}
+
+.page-transition .loader-anim {
+  width: clamp(150px, 24vw, 220px);
+  aspect-ratio: 750 / 250;
+}
+
+/* Verhindert einen Content-Flash / Scrollen, solange die
+   Seite noch hinter dem Overlay liegt */
+body.is-transitioning {
+  overflow: hidden;
+}

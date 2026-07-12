@@ -1,0 +1,60 @@
+/* =========================================================
+   DOSU – Custom Cursor
+   Mint-Punkt (folgt 1:1) + Ring im Logo-Look (folgt leicht
+   nachlaufend, invertiert per mix-blend-mode auf jedem Hintergrund).
+   Nur bei Maus-/Trackpad-Geraeten aktiv.
+   ========================================================= */
+
+@media (pointer: fine) {
+  body.custom-cursor,
+  body.custom-cursor a,
+  body.custom-cursor button,
+  body.custom-cursor .tab-btn,
+  body.custom-cursor input,
+  body.custom-cursor select,
+  body.custom-cursor textarea {
+    cursor: none;
+  }
+}
+
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--color-mint-400);
+  transition: opacity .2s ease, width .2s ease, height .2s ease;
+}
+
+.cursor-ring {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid #fff;
+  mix-blend-mode: difference;
+  opacity: .8;
+  transition: width .25s ease, height .25s ease, opacity .2s ease;
+}
+
+.cursor-ring.is-active {
+  width: 52px;
+  height: 52px;
+}
+
+.cursor-dot.is-active {
+  width: 4px;
+  height: 4px;
+}
+
+.cursor-dot.is-hidden,
+.cursor-ring.is-hidden {
+  opacity: 0;
+}

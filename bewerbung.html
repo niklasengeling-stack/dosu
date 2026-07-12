@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bewerbung – DOSU Wirtschaftsprüfung &amp; Steuerberatung</title>
+<meta name="description" content="Jetzt online bei DOSU AG oder der Kanzlei Schulte-Uebbing bewerben – Formular mit PDF-Upload für Lebenslauf und Zeugnisse.">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/transition.css">
+<link rel="stylesheet" href="styles/cursor.css">
+</head>
+<body>
+
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="loader-anim" id="loaderAnim"></div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="assets/logo/dosu-logo-white.svg" alt="DOSU">
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            Kanzlei
+            <svg class="nav-dropdown-chevron" viewBox="0 0 14 9" fill="none" aria-hidden="true"><path d="M1 1.5L7 7.5L13 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="ueber-uns.html">Überblick</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="ueber-uns.html#nachhaltigkeit">Nachhaltigkeit</a></li>
+            <li><a href="ueber-uns.html#auszeichnungen">Auszeichnungen</a></li>
+          </ul>
+        </li>
+        <li><a href="agentic-ai-arena.html">Agentic AI Arena</a></li>
+        <li><a href="karriere.html" aria-current="page">Karriere</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="login.html" class="btn-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+        Login
+      </a>
+      <button class="nav-toggle" aria-label="Menü öffnen" id="navToggle"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Start</a><span class="breadcrumb-sep" aria-hidden="true">/</span><a href="karriere.html">Karriere</a><span class="breadcrumb-sep" aria-hidden="true">/</span><span class="breadcrumb-current">Bewerbung</span></p>
+      <h1>Jetzt bewerben</h1>
+      <p class="lede">Egal ob auf eine unserer offenen Positionen oder initiativ – lade einfach deine Unterlagen als PDF hoch, wir melden uns zeitnah bei dir.</p>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="container">
+      <div class="form-card">
+      <div class="section-head">
+        <span class="eyebrow">Bewerbungsformular</span>
+        <h2>Deine Unterlagen</h2>
+      </div>
+      <form class="form-basic" onsubmit="return false;">
+        <div>
+          <label for="bew-position">Position*</label>
+          <select id="bew-position" name="position" required>
+            <option value="">-- bitte auswählen --</option>
+            <option value="pruefungs-steuerassistent">Prüfungs- und Steuerassistent (m/w/d) – DOSU AG</option>
+            <option value="wirtschaftspruefer">Wirtschaftsprüfer (m/w/d) – DOSU AG</option>
+            <option value="steuerberater">Steuerberater / Dipl. Finanzwirt (m/w/d) – Kanzlei Schulte-Uebbing</option>
+            <option value="bilanzbuchhalter">Bilanzbuchhalter (m/w/d) – Kanzlei Schulte-Uebbing</option>
+            <option value="steuerfachangestellter">Steuerfachangestellter / Steuerfachwirt (m/w/d) – Kanzlei Schulte-Uebbing</option>
+            <option value="fachwirt-wp">Fachwirt Wirtschaftsprüfung (m/w/d) – Kanzlei Schulte-Uebbing</option>
+            <option value="duales-studium">Duales Studium</option>
+            <option value="initiativ">Initiativbewerbung / sonstige Position</option>
+          </select>
+        </div>
+        <div class="form-row-2col">
+          <div>
+            <label for="bew-name">Name*</label>
+            <input type="text" id="bew-name" name="name" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="bew-email">E-Mail*</label>
+            <input type="email" id="bew-email" name="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="form-row-2col">
+          <div>
+            <label for="bew-telefon">Telefon</label>
+            <input type="tel" id="bew-telefon" name="telefon" autocomplete="tel">
+          </div>
+          <div>
+            <label for="bew-eintritt">Frühestmöglicher Eintritt</label>
+            <input type="text" id="bew-eintritt" name="eintritt" placeholder="z. B. ab sofort">
+          </div>
+        </div>
+        <div>
+          <label for="bew-nachricht">Anschreiben / kurze Nachricht</label>
+          <textarea id="bew-nachricht" name="nachricht" placeholder="Erzähl uns kurz von dir …"></textarea>
+        </div>
+        <div>
+          <label for="bew-datei">Lebenslauf &amp; Zeugnisse (PDF)*</label>
+          <div class="file-upload">
+            <input type="file" id="bew-datei" name="datei" accept=".pdf,application/pdf" class="file-upload-input" required>
+            <label for="bew-datei" class="file-upload-label">
+              <svg class="file-upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 16V4M12 4l-4 4M12 4l4 4"/>
+                <path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>
+              </svg>
+              <span class="file-upload-text">PDF auswählen oder hierher ziehen (max. 10 MB)</span>
+            </label>
+            <p class="file-upload-filename" id="bewDateiName"></p>
+          </div>
+        </div>
+        <div class="captcha">
+          <div class="captcha-row">
+            <svg class="captcha-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span class="captcha-label">Sicherheits-Check</span>
+          </div>
+          <div class="captcha-question">
+            <span class="captcha-question-text"></span>
+            <input type="text" inputmode="numeric" class="captcha-answer" aria-label="Antwort auf die Rechenaufgabe" required>
+            <button type="button" class="captcha-refresh" aria-label="Neue Aufgabe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+            </button>
+          </div>
+          <p class="captcha-status" aria-live="polite"></p>
+        </div>
+        <div class="form-consent">
+          <input type="checkbox" id="bew-datenschutz" name="datenschutz" required>
+          <label for="bew-datenschutz">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Bewerbungsdaten zu.*</label>
+        </div>
+        <div>
+          <button type="submit" class="btn btn-fill-mint">Bewerbung absenden</button>
+        </div>
+      </form>
+      <p class="badge-note">Hinweis: Dieses Formular ist aktuell eine reine Oberflächen-Vorlage ohne Backend – für einen echten Upload braucht es noch eine Anbindung (z. B. per Mail-API oder Webflow-Formular nach dem Umzug). Bis dahin erreichst du uns auch direkt per WhatsApp (0172 2308441), Skype (dsu.dosu) oder E-Mail an <a href="mailto:bewerbung@dosu.de">bewerbung@dosu.de</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <span class="eyebrow">Noch unsicher?</span>
+      <h2>Alle Benefits &amp; offenen Stellen im Überblick.</h2>
+      <p>Schau dir an, was DOSU/DSU als Arbeitgeber ausmacht, bevor du dich bewirbst.</p>
+      <div class="hero-cta">
+        <a href="karriere.html" class="btn btn-outline-mint">Zurück zu Karriere</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-logo">
+        <img src="assets/logo/dosu-logo-white.svg" alt="DOSU">
+        <p>Im Dorfe 61 · D-44339 Dortmund<br>Tel.: +49 231 880599-0<br>E-Mail: office@dosu.de</p>
+      </div>
+      <div>
+        <h4>Übersicht</h4>
+        <ul>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="agentic-ai-arena.html">Agentic AI Arena</a></li>
+          <li><a href="karriere.html">Karriere</a></li>
+          <li><a href="service.html">Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service</h4>
+        <ul>
+          <li><a href="https://outlook.office365.com/owa/calendar/Terminbuchung30min@dosu.de/bookings/">Terminbuchung</a></li>
+          <li><a href="service.html#downloads">Downloads</a></li>
+          <li><a href="bewerbung.html">Bewerbung</a></li>
+          <li><a href="https://dosu.berichtportal.de">Hinweisgebersystem</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="kontakt.html#anfahrt">Anfahrt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DOSU AG</span>
+      <span>Dienstleistung aus Leidenschaft</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+<script src="scripts/transition.js"></script>
+<script src="scripts/main.js"></script>
+<script src="scripts/cursor.js"></script>
+<script src="scripts/reveal.js"></script>
+<script src="scripts/select.js"></script>
+</body>
+</html>

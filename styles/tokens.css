@@ -53,10 +53,21 @@
 
   /* ---- Farbe: Akzent ---- */
   --color-mint-400: #3CDBC0;     /* Pantone 333 C (approx.) – Signature-Akzent, Buttons, KPIs */
+  --color-mint-600: #1FA98F;     /* Abgedunkelte Mint-Stufe – für Text auf hellem Grund (Hover/Active-States) */
+  --color-mint-700: #33C7AF;     /* Hover-Schattierung für gefüllte Mint-Buttons */
 
   /* ---- Neutral ---- */
   --color-white: #FFFFFF;
   --color-black: #000000;
+  --color-surface-tint: #F4F5FF;  /* Helle Flaechen-Toenung (nur fuer bewusst helle Inseln: Siegel-Karten) */
+  --color-surface-dark: #12154F;  /* Dunkle Flaechen-Toenung – alternierende Sections auf dunklem Grund */
+  --color-card-dark: rgba(255,255,255,.05);        /* Card-Flaeche auf dunklem Grund */
+  --color-card-dark-hover: rgba(255,255,255,.08);
+  --color-card-dark-border: rgba(255,255,255,.09);  /* Card-Rand auf dunklem Grund */
+  --color-indigo-600: #4B4F8A;    /* Fliesstext / Subtext auf hellem Grund */
+  --color-indigo-400: #6A6FA8;    /* Platzhalter-Text in Inputs, dezente Hinweise */
+  --color-indigo-300: #A9ADCF;    /* Deaktivierter/Placeholder-Zustand */
+  --color-error: #E8748A;         /* Fehler-/Validierungszustand (Formulare, Captcha) */
 
   /* ---- Gradient ---- */
   --gradient-hero: linear-gradient(180deg, var(--color-indigo-800) 0%, var(--color-periwinkle-500) 100%);

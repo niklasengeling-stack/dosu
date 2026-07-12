@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service – DOSU Wirtschaftsprüfung &amp; Steuerberatung</title>
+<meta name="description" content="Downloads, Terminbuchung, Hinweisgebersystem und nützliche Links für Mandant:innen von DOSU AG und der Kanzlei Schulte-Uebbing.">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/transition.css">
+<link rel="stylesheet" href="styles/cursor.css">
+</head>
+<body>
+
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="loader-anim" id="loaderAnim"></div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="assets/logo/dosu-logo-white.svg" alt="DOSU">
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            Kanzlei
+            <svg class="nav-dropdown-chevron" viewBox="0 0 14 9" fill="none" aria-hidden="true"><path d="M1 1.5L7 7.5L13 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="ueber-uns.html">Überblick</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="ueber-uns.html#nachhaltigkeit">Nachhaltigkeit</a></li>
+            <li><a href="ueber-uns.html#auszeichnungen">Auszeichnungen</a></li>
+          </ul>
+        </li>
+        <li><a href="agentic-ai-arena.html">Agentic AI Arena</a></li>
+        <li><a href="karriere.html">Karriere</a></li>
+        <li><a href="service.html" aria-current="page">Service</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="login.html" class="btn-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+        Login
+      </a>
+      <button class="nav-toggle" aria-label="Menü öffnen" id="navToggle"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Start</a><span class="breadcrumb-sep" aria-hidden="true">/</span><span class="breadcrumb-current">Service</span></p>
+      <h1>Service</h1>
+      <p class="lede">Praktische Infos zum Downloaden, Ihr persönlicher Zugang und alles Weitere rund um die Zusammenarbeit mit uns.</p>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="container">
+      <div class="pillar-grid" style="grid-template-columns: repeat(3, minmax(0,1fr));">
+        <article class="pillar-card">
+          <h3>Terminbuchung</h3>
+          <p>Buchen Sie direkt online einen 30-minütigen Beratungstermin.</p>
+          <div class="hero-cta card-cta"><a href="https://outlook.office365.com/owa/calendar/Terminbuchung30min@dosu.de/bookings/" class="btn btn-outline-mint">Termin buchen</a></div>
+        </article>
+        <article class="pillar-card">
+          <h3>Ihr persönlicher Zugang</h3>
+          <p>Login-Bereich für Mandant:innen mit direktem Zugriff auf Ihre Unterlagen.</p>
+          <div class="hero-cta card-cta"><a href="login.html" class="btn btn-outline-mint">Zum Login</a></div>
+        </article>
+        <article class="pillar-card">
+          <h3>Hinweisgebersystem</h3>
+          <p>Vertrauliche Meldungen über unser externes Berichtsportal.</p>
+          <div class="hero-cta card-cta"><a href="https://dosu.berichtportal.de" class="btn btn-outline-mint">Zum Portal</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="karriere" id="downloads">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Praktische Infos</span>
+        <h2>Downloads</h2>
+      </div>
+      <ul class="link-list">
+        <li><a href="assets/downloads/checkliste-est-2025.pdf">Checkliste Unterlagen für die Einkommensteuererklärung 2025</a></li>
+        <li><a href="assets/downloads/checkliste-est-2024.pdf">Checkliste Unterlagen für die Einkommensteuererklärung 2024</a></li>
+        <li><a href="assets/downloads/vortrag-bilanzierung-kapg-2023.pdf">Vortrag: Bilanzierung und Besteuerung von Kapitalgesellschaften (2023)</a></li>
+        <li><a href="assets/downloads/befreiungsantrag-rv-pflicht.pdf">Antrag auf Befreiung von der Rentenversicherungspflicht</a></li>
+        <li><a href="https://dosu.data-wiz.de/">Personalfragebögen</a></li>
+      </ul>
+      <p class="badge-note">Hinweis: Die verlinkten PDF-Dateien sind Platzhalter-Pfade – die Originaldokumente lege ich auf Zuruf im Ordner <code>assets/downloads/</code> ab.</p>
+    </div>
+  </section>
+
+  <section class="services" id="erklaervideos">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Kurz erklärt</span>
+        <h2>Erklärvideos</h2>
+        <p>Kurze Videos zu verschiedenen steuerlichen und wirtschaftsprüferischen Themen – folgen in Kürze.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="karriere" id="links">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Weiterführend</span>
+        <h2>Links</h2>
+        <p>Eine wertfreie Auswahl nützlicher Anlaufstellen aus der Region – ohne Anspruch auf Vollständigkeit.</p>
+      </div>
+      <ul class="link-list" style="grid-template-columns: repeat(2, 1fr); display: grid;">
+        <li><a href="https://www.bafin.de/">Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)</a></li>
+        <li><a href="https://www.bundesfinanzministerium.de/">Bundesfinanzministerium</a></li>
+        <li><a href="https://www.datev.de/">DATEV</a></li>
+        <li><a href="https://www.idw.de/">IDW e.V.</a></li>
+        <li><a href="https://www.dortmund.ihk.de/">IHK Dortmund</a></li>
+        <li><a href="https://www.steuerberaterkammer-westfalen-lippe.de/">Steuerberaterkammer Westfalen-Lippe</a></li>
+        <li><a href="https://www.wpk.de/">Wirtschaftsprüferkammer</a></li>
+        <li><a href="https://www.destatis.de/">Statistisches Bundesamt</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <span class="eyebrow">Direkter Draht</span>
+      <h2>Etwas nicht gefunden?</h2>
+      <p>Schreiben Sie uns – wir helfen gerne weiter.</p>
+      <div class="hero-cta">
+        <a href="kontakt.html" class="btn btn-fill-mint">Kontakt aufnehmen</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-logo">
+        <img src="assets/logo/dosu-logo-white.svg" alt="DOSU">
+        <p>Im Dorfe 61 · D-44339 Dortmund<br>Tel.: +49 231 880599-0<br>E-Mail: office@dosu.de</p>
+      </div>
+      <div>
+        <h4>Übersicht</h4>
+        <ul>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="agentic-ai-arena.html">Agentic AI Arena</a></li>
+          <li><a href="karriere.html">Karriere</a></li>
+          <li><a href="service.html">Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service</h4>
+        <ul>
+          <li><a href="https://outlook.office365.com/owa/calendar/Terminbuchung30min@dosu.de/bookings/">Terminbuchung</a></li>
+          <li><a href="service.html#downloads">Downloads</a></li>
+          <li><a href="bewerbung.html">Bewerbung</a></li>
+          <li><a href="https://dosu.berichtportal.de">Hinweisgebersystem</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="kontakt.html#anfahrt">Anfahrt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DOSU AG</span>
+      <span>Dienstleistung aus Leidenschaft</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+<script src="scripts/transition.js"></script>
+<script src="scripts/main.js"></script>
+<script src="scripts/cursor.js"></script>
+<script src="scripts/reveal.js"></script>
+</body>
+</html>

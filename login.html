@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login – Ihr persönlicher Zugang | DOSU</title>
+<meta name="description" content="Ihr persönlicher Zugang zu DOSU AG und der Kanzlei Schulte-Uebbing – melden Sie sich an, um auf Ihre Unterlagen zuzugreifen.">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/transition.css">
+<link rel="stylesheet" href="styles/cursor.css">
+</head>
+<body>
+
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="loader-anim" id="loaderAnim"></div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="assets/logo/dosu-logo-white.svg" alt="DOSU">
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            Kanzlei
+            <svg class="nav-dropdown-chevron" viewBox="0 0 14 9" fill="none" aria-hidden="true"><path d="M1 1.5L7 7.5L13 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="ueber-uns.html">Überblick</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="ueber-uns.html#nachhaltigkeit">Nachhaltigkeit</a></li>
+            <li><a href="ueber-uns.html#auszeichnungen">Auszeichnungen</a></li>
+          </ul>
+        </li>
+        <li><a href="agentic-ai-arena.html">Agentic AI Arena</a></li>
+        <li><a href="karriere.html">Karriere</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="login.html" class="btn-icon" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+        Login
+      </a>
+      <button class="nav-toggle" aria-label="Menü öffnen" id="navToggle"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Start</a><span class="breadcrumb-sep" aria-hidden="true">/</span><span class="breadcrumb-current">Login</span></p>
+      <h1>Ihr persönlicher Zugang</h1>
+      <p class="lede">Melden Sie sich an, um auf Ihre Unterlagen, Auswertungen und Dokumente zuzugreifen.</p>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="container">
+      <div class="auth-wrap">
+        <div class="auth-card">
+          <h2>Willkommen zurück.</h2>
+          <p>Bitte melden Sie sich mit Ihren Zugangsdaten an.</p>
+          <form class="form-basic" onsubmit="return false;">
+            <div class="form-row-2col">
+              <div>
+                <label for="login-email">E-Mail*</label>
+                <input type="email" id="login-email" name="email" autocomplete="username" required>
+              </div>
+              <div>
+                <label for="login-passwort">Passwort*</label>
+                <input type="password" id="login-passwort" name="passwort" autocomplete="current-password" required>
+              </div>
+            </div>
+            <div class="auth-row">
+              <label><input type="checkbox" name="bleiben"> Angemeldet bleiben</label>
+              <a href="#">Passwort vergessen?</a>
+            </div>
+            <div class="captcha">
+              <div class="captcha-row">
+                <svg class="captcha-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+                <span class="captcha-label">Sicherheits-Check</span>
+              </div>
+              <div class="captcha-question">
+                <span class="captcha-question-text"></span>
+                <input type="text" inputmode="numeric" class="captcha-answer" aria-label="Antwort auf die Rechenaufgabe" required>
+                <button type="button" class="captcha-refresh" aria-label="Neue Aufgabe">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+                </button>
+              </div>
+              <p class="captcha-status" aria-live="polite"></p>
+            </div>
+            <div>
+              <button type="submit" class="btn btn-fill-mint" style="width: 100%; justify-content: center;">Anmelden</button>
+            </div>
+          </form>
+          <div class="auth-foot">
+            Noch keinen Zugang? <a href="registrieren.html">Jetzt registrieren</a>
+          </div>
+        </div>
+      </div>
+      <p class="badge-note" style="max-width: 560px; margin: var(--space-3) auto 0;">Hinweis: Dieser Login ist aktuell eine reine Oberflächen-Vorlage ohne Backend. Für einen echten Mandant:innen-Zugang braucht es noch eine Anbindung an ein Identitäts-/Portalsystem (z. B. DATEV Unternehmen online, ein Webflow-Member-Add-on oder ein eigenes Backend) – dafür sind sensible Mandantendaten zu wichtig für eine reine Kulisse.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-logo">
+        <img src="assets/logo/dosu-logo-white.svg" alt="DOSU">
+        <p>Im Dorfe 61 · D-44339 Dortmund<br>Tel.: +49 231 880599-0<br>E-Mail: office@dosu.de</p>
+      </div>
+      <div>
+        <h4>Übersicht</h4>
+        <ul>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="agentic-ai-arena.html">Agentic AI Arena</a></li>
+          <li><a href="karriere.html">Karriere</a></li>
+          <li><a href="service.html">Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service</h4>
+        <ul>
+          <li><a href="https://outlook.office365.com/owa/calendar/Terminbuchung30min@dosu.de/bookings/">Terminbuchung</a></li>
+          <li><a href="service.html#downloads">Downloads</a></li>
+          <li><a href="bewerbung.html">Bewerbung</a></li>
+          <li><a href="https://dosu.berichtportal.de">Hinweisgebersystem</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="kontakt.html#anfahrt">Anfahrt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DOSU AG</span>
+      <span>Dienstleistung aus Leidenschaft</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+<script src="scripts/transition.js"></script>
+<script src="scripts/main.js"></script>
+<script src="scripts/cursor.js"></script>
+<script src="scripts/reveal.js"></script>
+</body>
+</html>
