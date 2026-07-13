@@ -89,6 +89,7 @@ p { margin: 0 0 var(--space-2); }
 .btn-outline-mint { background: transparent; color: var(--color-white); border-color: var(--color-mint-400); }
 .btn-outline-mint:hover { background: var(--color-mint-400); color: var(--color-indigo-900); }
 
+
 /* ---------- Header ---------- */
 .site-header {
   position: sticky;
@@ -1217,7 +1218,11 @@ p { margin: 0 0 var(--space-2); }
 }
 .captcha-refresh:hover { color: var(--color-mint-400); background: rgba(255,255,255,.06); }
 .captcha-refresh svg { width: 16px; height: 16px; }
-.captcha-status { font-size: 0.8rem; font-weight: var(--fw-medium); min-height: 1.1em; }
+.captcha-status { font-size: 0.8rem; font-weight: var(--fw-medium); margin: 0; }
+/* Solange noch keine Rechenaufgabe validiert wurde, ist der Status-Absatz
+   leer – ohne :empty würde trotzdem die volle Zeilenhöhe (+ Flex-Gap des
+   .captcha-Containers) als Leerraum unter der Aufgabe stehen bleiben. */
+.captcha-status:empty { display: none; }
 .captcha-status.is-valid { color: var(--color-mint-400); }
 .captcha-status.is-invalid { color: var(--color-error); }
 .captcha.is-valid { border-color: var(--color-mint-400); }
