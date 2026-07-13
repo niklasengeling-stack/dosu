@@ -809,6 +809,11 @@ p { margin: 0 0 var(--space-2); }
 }
 .custom-select-label {
   flex: 1;
+  /* Ohne min-width:0 ignoriert ein Flex-Kind sein overflow/ellipsis und
+     wächst stattdessen auf die volle Textbreite – klassische Flexbox-Falle,
+     die den Trigger bei langen Optionstexten (z. B. lange Jobtitel) über
+     den Rand hinausschieben ließ. */
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
