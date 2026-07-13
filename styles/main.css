@@ -735,6 +735,14 @@ p { margin: 0 0 var(--space-2); }
 
 /* ---------- Formular (statisch, ohne Backend) ---------- */
 .form-basic { display: grid; gap: var(--space-2); max-width: 640px; }
+/* Grid-Items haben per Spec ein implizites min-width:auto, das sich am
+   Inhalt orientiert (z. B. am ausgewählten Custom-Select-Text). Ohne diese
+   Regel kann ein einzelnes langes Wort/Label die komplette Grid-Spalte –
+   und damit ALLE Felder im Formular – nach rechts über den Viewport-Rand
+   aufblähen (v. a. iOS Safari). */
+.form-basic > * { min-width: 0; }
+.form-row-2col > * { min-width: 0; }
+.custom-select { min-width: 0; }
 .form-basic label { display: block; font-size: 0.85rem; font-weight: var(--fw-medium); color: var(--color-lavender-200); margin-bottom: 6px; }
 .form-basic input, .form-basic select, .form-basic textarea {
   width: 100%;
@@ -829,6 +837,7 @@ p { margin: 0 0 var(--space-2); }
 .custom-select-list {
   position: absolute;
   left: 0;
+  right: 0;
   top: calc(100% + 8px);
   z-index: 20;
   margin: 0;
@@ -838,9 +847,12 @@ p { margin: 0 0 var(--space-2); }
   border-radius: 14px;
   border: 1px solid rgba(10,13,69,.08);
   box-shadow: 0 20px 40px -16px rgba(10,13,69,.28);
-  min-width: 100%;
-  width: max-content;
-  max-width: min(360px, 90vw);
+  /* An die Breite des Triggers gebunden (left+right statt width:max-content),
+     damit die Liste nie über den Viewport-Rand hinausragen kann, egal wie
+     lang der längste Optionstext ist – der Text wird stattdessen im
+     Options-Item umgebrochen (siehe .custom-select-option). */
+  width: auto;
+  max-width: 100%;
   max-height: 260px;
   overflow-y: auto;
   overflow-x: hidden;
